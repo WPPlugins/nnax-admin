@@ -4,7 +4,7 @@ Tags: admin, menu, dashboard, email
 Requires at least: 5.0
 Tested up to: 7.0.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,17 +69,26 @@ Yes. The plugin is fully internationalized using the `nnax-admin` text domain an
 
 == Screenshots ==
 
-1. Central plugin dashboard with access to the main customization modules
-2. Menu visibility controls and drag-and-drop menu ordering
-3. Example page structure demonstrating hook-based extensibility
+1. Menu customization: Hide selected WordPress admin menu items and rearrange the complete menu order using drag and drop for roles or individual users.
+2. Dashboard widgets: Define which dashboard widgets are visible for each WordPress user role, with optional overrides for individual users.
+3. Email branding: Customize outgoing WordPress emails with a branded HTML template, sender details, adjustable logo, footer content, test emails, and a live preview.
+4. User profile: Create a simplified custom profile page, define its URL slug, and select which WordPress user roles can access it.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+
+Improved compatibility with separately distributed add-ons and extension-provided settings pages.
 
 = 1.0.0 =
 
 Role/user-scoped menu and dashboard rules, email branding, and Premium compatibility API.
 
 == Changelog ==
+
+= 1.0.1 =
+* Improved callback compatibility for settings pages provided by separately distributed add-ons.
+* Improved compatibility between the free host plugin and extension-provided settings pages.
 
 = 1.0.0 =
 * Added role- and user-scoped menu visibility and ordering.

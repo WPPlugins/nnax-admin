@@ -208,6 +208,14 @@ class Settings {
 	public function __call( $name, $args ) {
 		if ( 0 === strpos( $name, 'render_' ) && '_page' === substr( $name, -5 ) ) {
 			$template = str_replace( array( 'render_', '_page' ), '', $name );
+			$premium_template_aliases = array(
+				'logo'    => 'logo-colors',
+				'toolbar' => 'toolbar-settings',
+				'updates' => 'update-settings',
+			);
+			if ( isset( $premium_template_aliases[ $template ] ) ) {
+				$template = $premium_template_aliases[ $template ];
+			}
 			$premium_templates = array( 'export-import', 'audit', 'general-settings', 'logo-colors', 'update-settings', 'toolbar-settings' );
 			if ( 'export' === $template ) {
 				$template = 'export-import';

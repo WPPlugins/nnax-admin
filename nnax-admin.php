@@ -3,7 +3,7 @@
  * Plugin Name: nnax Admin
  * Plugin URI:  https://www.expertonaut.de/produkt/nnax-admin/
  * Description: WordPress admin menu, dashboard, profile, and email branding controls with premium extension hooks.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      S. Heinrich - nnax IT-Lösungen
  * Author URI:  https://www.nnax.de
  * License:     GPL-2.0-or-later
@@ -29,7 +29,7 @@ final class NNAXADMIN_Plugin {
 	private static $instance = null;
 
 	/** @var string */
-	private $version = '1.0.0';
+	private $version = '1.0.1';
 
 	/** @var string */
 	private $plugin_dir;
