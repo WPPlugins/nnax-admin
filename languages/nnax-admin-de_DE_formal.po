@@ -1,0 +1,628 @@
+# Copyright (C) 2026 S. Heinrich - nnax IT-Lösungen
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: nnax Admin 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nnax-admin\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-06T09:07:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nnax-admin\n"
+
+#. Plugin Name of the plugin
+#: nnax-admin.php
+#: includes/class-helper.php:31
+#: includes/class-helper.php:34
+msgid "nnax Admin"
+msgstr "nnax Admin"
+
+#. Plugin URI of the plugin
+#: nnax-admin.php
+msgid "https://www.expertonaut.de/produkt/nnax-admin/"
+msgstr "https://www.expertonaut.de/produkt/nnax-admin/"
+
+#. Description of the plugin
+#: nnax-admin.php
+msgid "WordPress admin menu, dashboard, profile, and email branding controls with premium extension hooks."
+msgstr "Steuerung für WordPress-Admin-Menü, Dashboard, Profil und E-Mail-Branding mit Schnittstellen für Premium-Erweiterungen."
+
+#. Author of the plugin
+#: nnax-admin.php
+msgid "S. Heinrich - nnax IT-Lösungen"
+msgstr "S. Heinrich - nnax IT-Lösungen"
+
+#. Author URI of the plugin
+#: nnax-admin.php
+msgid "https://www.nnax.de"
+msgstr "https://www.nnax.de"
+
+#. translators: %d: number of imported items.
+#: includes/class-admin-menu.php:45
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:87
+#, php-format
+msgid "Import successful - %d items were applied."
+msgstr "Import erfolgreich – %d Elemente wurden übernommen."
+
+#: includes/class-admin-menu.php:47
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:89
+msgid "Import completed."
+msgstr "Import abgeschlossen."
+
+#: includes/class-admin-menu.php:50
+#: includes/class-admin-menu.php:59
+#: includes/class-my-profile.php:350
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:71
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:92
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:113
+msgid "Success"
+msgstr "Erfolg"
+
+#: includes/class-admin-menu.php:50
+#: includes/class-admin-menu.php:62
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:92
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:116
+msgid "Notice"
+msgstr "Hinweis"
+
+#: includes/class-admin-menu.php:60
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:114
+msgid "Warning"
+msgstr "Warnung"
+
+#: includes/class-admin-menu.php:61
+#: includes/class-admin-menu.php:67
+#: includes/class-my-profile.php:333
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:115
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:131
+msgid "Error"
+msgstr "Fehler"
+
+#: includes/class-admin-menu.php:98
+#: includes/class-admin-menu.php:138
+#: includes/class-admin-menu.php:169
+#: includes/class-dashboard-editor.php:111
+#: includes/class-email-branding.php:238
+#: includes/class-email-branding.php:261
+#: includes/class-menu-editor.php:92
+#: includes/class-menu-editor.php:115
+#: includes/class-my-profile.php:314
+#: includes/class-nnaxadmin-settings.php:117
+#: includes/class-nnaxadmin-settings.php:133
+#: includes/class-nnaxadmin-settings.php:145
+#: includes/class-nnaxadmin-settings.php:151
+#: includes/class-nnaxadmin-settings.php:157
+msgid "No access."
+msgstr "Kein Zugriff."
+
+#: includes/class-admin-menu.php:127
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:72
+msgid "Saved."
+msgstr "Gespeichert."
+
+#: includes/class-admin-menu.php:158
+#: includes/class-admin-menu.php:183
+#: includes/class-dashboard-editor.php:143
+msgid "Reset complete."
+msgstr "Zurücksetzen abgeschlossen."
+
+#: includes/class-email-branding.php:204
+#: includes/class-woocommerce-email-branding.php:53
+msgid "This is your email footer."
+msgstr "Dies ist Ihr E-Mail-Footer."
+
+#: includes/class-email-branding.php:256
+msgid "Template was saved."
+msgstr "Vorlage wurde gespeichert."
+
+#: includes/class-email-branding.php:277
+msgid "Template was reset to default."
+msgstr "Vorlage wurde auf Standard zurückgesetzt."
+
+#: includes/class-email-branding.php:300
+msgid "Please enter a valid email address for the test email."
+msgstr "Bitte geben Sie eine gültige E-Mail-Adresse für die Test-E-Mail ein."
+
+#. translators: %s: the invalid from-email address.
+#: includes/class-email-branding.php:315
+#, php-format
+msgid "The sender email address \"%s\" is invalid. Please enter a valid sender address or leave the field empty."
+msgstr "Die Absender-E-Mail-Adresse „%s“ ist ungültig. Bitte geben Sie eine gültige Absenderadresse ein oder lassen Sie das Feld leer."
+
+#: includes/class-email-branding.php:323
+msgid "nnax Admin test email"
+msgstr "nnax Admin Test-E-Mail"
+
+#: includes/class-email-branding.php:324
+msgid "This is a test email with your branding."
+msgstr "Dies ist eine Test-E-Mail mit Ihrem Branding."
+
+#. translators: %s: recipient email address.
+#: includes/class-email-branding.php:373
+#, php-format
+msgid "Test email was sent to %s."
+msgstr "Test-E-Mail wurde an %s gesendet."
+
+#: includes/class-email-branding.php:406
+msgid "The test email could not be sent."
+msgstr "Die Test-E-Mail konnte nicht gesendet werden."
+
+#: includes/class-email-branding.php:411
+msgid "The email could not be prepared internally. Please check the sender address and email settings."
+msgstr "Die E-Mail konnte intern nicht vorbereitet werden. Bitte überprüfen Sie die Absenderadresse und die E-Mail-Einstellungen."
+
+#: includes/class-email-branding.php:414
+msgid "The PHP mail function is not available on this server. An SMTP plugin is required."
+msgstr "Die PHP-Mail-Funktion ist auf diesem Server nicht verfügbar. Ein SMTP-Plugin wird benötigt."
+
+#: includes/class-email-branding.php:415
+msgid "SMTP connection failed. Please check the SMTP settings."
+msgstr "SMTP-Verbindung fehlgeschlagen. Bitte überprüfen Sie die SMTP-Einstellungen."
+
+#: includes/class-email-branding.php:416
+msgid "Connection to the SMTP server failed."
+msgstr "Verbindung zum SMTP-Server fehlgeschlagen."
+
+#: includes/class-email-branding.php:417
+msgid "SMTP error: connection to the SMTP server is not possible."
+msgstr "SMTP-Fehler: Verbindung zum SMTP-Server nicht möglich."
+
+#: includes/class-email-branding.php:418
+msgid "SMTP error: authentication failed. Check the username or password."
+msgstr "SMTP-Fehler: Authentifizierung fehlgeschlagen. Überprüfen Sie den Benutzernamen oder das Passwort."
+
+#: includes/class-email-branding.php:419
+msgid "An invalid sender email address was provided."
+msgstr "Es wurde eine ungültige Absender-E-Mail-Adresse angegeben."
+
+#: includes/class-email-branding.php:420
+msgid "The email message is empty."
+msgstr "Die E-Mail-Nachricht ist leer."
+
+#: includes/class-email-branding.php:421
+msgid "At least one recipient email address is required."
+msgstr "Mindestens eine Empfänger-E-Mail-Adresse ist erforderlich."
+
+#: includes/class-email-branding.php:422
+msgid "Mailer error: the email could not be sent."
+msgstr "E-Mail-Fehler: Die E-Mail konnte nicht gesendet werden."
+
+#: includes/class-email-branding.php:423
+msgid "The specified sender address was rejected by the server."
+msgstr "Die angegebene Absenderadresse wurde vom Server abgelehnt."
+
+#: includes/class-email-branding.php:424
+msgid "The recipient list is empty."
+msgstr "Die Empfängerliste ist leer."
+
+#: includes/class-email-branding.php:425
+msgid "Opening the SMTP connection failed."
+msgstr "Öffnen der SMTP-Verbindung fehlgeschlagen."
+
+#: includes/class-email-branding.php:426
+msgid "There is no connection to the SMTP server."
+msgstr "Es besteht keine Verbindung zum SMTP-Server."
+
+#: includes/class-email-branding.php:439
+msgid "Please check the email settings. An SMTP plugin is required for local server environments."
+msgstr "Bitte überprüfen Sie die E-Mail-Einstellungen. Für lokale Serverumgebungen ist ein SMTP-Plugin erforderlich."
+
+#: includes/class-my-profile.php:84
+#: includes/class-my-profile.php:85
+#: includes/class-my-profile.php:323
+msgid "My profile"
+msgstr "Mein Profil"
+
+#: includes/class-my-profile.php:199
+msgid "Please enter a valid email address."
+msgstr "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+
+#: includes/class-my-profile.php:203
+msgid "This email address is already in use."
+msgstr "Diese E-Mail-Adresse wird bereits verwendet."
+
+#: includes/class-my-profile.php:217
+msgid "The passwords do not match."
+msgstr "Die Passwörter stimmen nicht überein."
+
+#: includes/class-my-profile.php:219
+msgid "The password should have at least 8 characters."
+msgstr "Das Passwort muss mindestens 8 Zeichen enthalten."
+
+#: includes/class-my-profile.php:341
+msgid "Profile saved."
+msgstr "Profil gespeichert."
+
+#: includes/class-my-profile.php:342
+msgid "Profile saved. Password was changed."
+msgstr "Profil gespeichert. Das Passwort wurde geändert."
+
+#: includes/class-my-profile.php:343
+msgid "All other sessions were logged out."
+msgstr "Alle anderen Sitzungen wurden abgemeldet."
+
+#: includes/class-my-profile.php:366
+msgid "Color scheme"
+msgstr "Farbschema"
+
+#: includes/class-my-profile.php:372
+msgid "Color scheme selection is not available."
+msgstr "Die Auswahl des Farbschemas ist nicht verfügbar."
+
+#: includes/class-my-profile.php:379
+msgid "Username"
+msgstr "Benutzername"
+
+#: includes/class-my-profile.php:385
+msgid "First name"
+msgstr "Vorname"
+
+#: includes/class-my-profile.php:398
+msgid "Last name"
+msgstr "Nachname"
+
+#: includes/class-my-profile.php:411
+msgid "Email"
+msgstr "E-Mail"
+
+#: includes/class-my-profile.php:423
+msgid "New password"
+msgstr "Neues Passwort"
+
+#: includes/class-my-profile.php:428
+msgid "Generate new password"
+msgstr "Neues Passwort generieren"
+
+#: includes/class-my-profile.php:445
+msgid "Show password"
+msgstr "Passwort anzeigen"
+
+#: includes/class-my-profile.php:447
+msgid "Show"
+msgstr "Anzeigen"
+
+#: includes/class-my-profile.php:451
+msgid "Cancel password change"
+msgstr "Passwortänderung abbrechen"
+
+#: includes/class-my-profile.php:452
+#: templates/admin/menu-editor.php:183
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: includes/class-my-profile.php:461
+msgid "Leave empty if the password should stay unchanged."
+msgstr "Leer lassen, wenn das Passwort unverändert bleiben soll."
+
+#: includes/class-my-profile.php:473
+msgid "Save"
+msgstr "Speichern"
+
+#: includes/class-my-profile.php:480
+msgid "Sessions"
+msgstr "Sitzungen"
+
+#: includes/class-my-profile.php:486
+msgid "Logs you out on all other devices/browsers. This session stays active."
+msgstr "Meldet Sie auf allen anderen Geräten und in allen anderen Browsern ab. Diese Sitzung bleibt aktiv."
+
+#: includes/class-my-profile.php:494
+msgid "Log out everywhere"
+msgstr "Überall abmelden"
+
+#: includes/class-nnaxadmin-assets.php:68
+#: templates/admin/email-branding.php:78
+msgid "Choose image"
+msgstr "Bild auswählen"
+
+#: includes/class-nnaxadmin-assets.php:69
+msgid "Use image"
+msgstr "Bild verwenden"
+
+#: includes/class-nnaxadmin-assets.php:70
+msgid "Choose file"
+msgstr "Datei auswählen"
+
+#: includes/class-nnaxadmin-assets.php:71
+msgid "No file selected"
+msgstr "Keine Datei ausgewählt"
+
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:27
+msgid "Logo & Design"
+msgstr "Logo & Design"
+
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:28
+msgid "Toolbar & Footer"
+msgstr "Toolbar & Footer"
+
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:29
+#: includes/class-nnaxadmin-settings.php:165
+#: includes/class-nnaxadmin-settings.php:166
+msgid "Menu Editor"
+msgstr "Menü-Editor"
+
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:30
+msgid "Update Manager"
+msgstr "Update-Manager"
+
+#: includes/class-nnaxadmin-settings-admin-ui-trait.php:31
+#: includes/class-nnaxadmin-settings.php:186
+#: includes/class-nnaxadmin-settings.php:187
+msgid "User Profile"
+msgstr "Benutzerprofil"
+
+#: includes/class-nnaxadmin-settings.php:57
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-nnaxadmin-settings.php:172
+#: includes/class-nnaxadmin-settings.php:173
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/class-nnaxadmin-settings.php:179
+#: includes/class-nnaxadmin-settings.php:180
+msgid "Email Branding"
+msgstr "E-Mail-Branding"
+
+#: includes/readonly-banner.php:24
+msgid "Read-only access enabled"
+msgstr "Nur-Lese-Zugriff aktiviert"
+
+#: includes/readonly-banner.php:25
+msgid "Changes and critical actions are disabled for your role."
+msgstr "Änderungen und wichtige Aktionen sind für Ihre Rolle deaktiviert."
+
+#. translators: %s: relative plugin file path.
+#: nnax-admin.php:139
+#, php-format
+msgid "Required plugin file is missing: %s"
+msgstr "Die erforderliche Plugin-Datei fehlt: %s"
+
+#: templates/admin/dashboard-settings.php:21
+msgid "Dashboard widgets (whitelist by role)"
+msgstr "Dashboard-Widgets (Positivliste nach Rolle)"
+
+#: templates/admin/dashboard-settings.php:22
+msgid "Define which dashboard widgets are visible for each role. If none are selected, all widgets are shown."
+msgstr "Legen Sie fest, welche Dashboard-Widgets für jede Rolle sichtbar sind. Wenn keine ausgewählt sind, werden alle Widgets angezeigt."
+
+#: templates/admin/dashboard-settings.php:35
+msgid "Activity"
+msgstr "Aktivität"
+
+#: templates/admin/dashboard-settings.php:36
+msgid "At a glance"
+msgstr "Auf einen Blick"
+
+#: templates/admin/dashboard-settings.php:37
+msgid "Quick draft"
+msgstr "Schnellentwurf"
+
+#: templates/admin/dashboard-settings.php:38
+msgid "WordPress events and news"
+msgstr "WordPress-Veranstaltungen und -Neuigkeiten"
+
+#: templates/admin/dashboard-settings.php:39
+msgid "Site health status"
+msgstr "Website-Zustand"
+
+#: templates/admin/dashboard-settings.php:85
+msgid "Individual user rule"
+msgstr "Einzelbenutzer-Regel"
+
+#: templates/admin/dashboard-settings.php:86
+msgid "An individual user rule takes precedence over the user role rule."
+msgstr "Eine Regel für einen einzelnen Benutzer hat Vorrang vor der Benutzerrollen-Regel."
+
+#: templates/admin/dashboard-settings.php:88
+msgid "Select a user"
+msgstr "Benutzer auswählen"
+
+#: templates/admin/dashboard-settings.php:110
+#: templates/admin/email-branding.php:128
+#: templates/admin/menu-editor.php:174
+#: templates/admin/userprofile.php:103
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+#: templates/admin/dashboard-settings.php:120
+#: templates/admin/dashboard-settings.php:121
+#: templates/admin/userprofile.php:113
+#: templates/admin/userprofile.php:114
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: templates/admin/email-branding.php:22
+msgid "This is the email footer."
+msgstr "Dies ist Ihr E-Mail-Footer."
+
+#: templates/admin/email-branding.php:25
+msgid "Logo"
+msgstr "Logo"
+
+#: templates/admin/email-branding.php:31
+msgid "This is sample content for the email preview."
+msgstr "Dies ist ein Beispieltext für die E-Mail-Vorschau."
+
+#: templates/admin/email-branding.php:40
+msgid "Email branding"
+msgstr "E-Mail-Branding"
+
+#: templates/admin/email-branding.php:41
+msgid "Customize the email template here."
+msgstr "Passen Sie hier die E-Mail-Vorlage an."
+
+#: templates/admin/email-branding.php:51
+msgid "Enable email branding"
+msgstr "E-Mail-Branding aktivieren"
+
+#: templates/admin/email-branding.php:63
+#: templates/admin/email-branding.php:67
+msgid "Send test email"
+msgstr "Test-E-Mail senden"
+
+#: templates/admin/email-branding.php:65
+msgid "recipient@example.com"
+msgstr "empfaenger@beispiel.de"
+
+#: templates/admin/email-branding.php:75
+msgid "Fallback logo (if theme has no logo)"
+msgstr "Fallback-Logo (falls Theme kein Logo hat)"
+
+#: templates/admin/email-branding.php:82
+msgid "Adjust logo width"
+msgstr "Logo-Breite anpassen"
+
+#: templates/admin/email-branding.php:97
+msgid "Sender name"
+msgstr "Absendername"
+
+#: templates/admin/email-branding.php:101
+msgid "Sender email"
+msgstr "Absender-E-Mail"
+
+#: templates/admin/email-branding.php:107
+msgid "Footer HTML"
+msgstr "Footer-HTML"
+
+#: templates/admin/email-branding.php:114
+msgid "HTML template"
+msgstr "HTML-Vorlage"
+
+#: templates/admin/email-branding.php:119
+msgid "Live preview"
+msgstr "Live-Vorschau"
+
+#: templates/admin/email-branding.php:133
+msgid "Reset to default"
+msgstr "Auf Standard zurücksetzen"
+
+#: templates/admin/menu-editor.php:79
+msgid "Menu customization"
+msgstr "Menü-Anpassung"
+
+#: templates/admin/menu-editor.php:80
+msgid "Hide menu items and customize the menu order."
+msgstr "Menüpunkte ausblenden und die Menü-Reihenfolge anpassen."
+
+#: templates/admin/menu-editor.php:91
+msgid "Rule scope"
+msgstr "Regel-Geltungsbereich"
+
+#: templates/admin/menu-editor.php:92
+msgid "Select a role or individual user. Individual user rules take precedence over role rules."
+msgstr "Wählen Sie eine Rolle oder einen einzelnen Benutzer aus. Regeln für einzelne Benutzer haben Vorrang vor Rollenregeln."
+
+#: templates/admin/menu-editor.php:95
+msgid "Default / legacy rule"
+msgstr "Standard- / Legacy-Regel"
+
+#: templates/admin/menu-editor.php:96
+msgid "Role rule"
+msgstr "Rollenregel"
+
+#: templates/admin/menu-editor.php:97
+msgid "User rule"
+msgstr "Benutzerregel"
+
+#: templates/admin/menu-editor.php:117
+msgid "Hide menu items"
+msgstr "Menüpunkte ausblenden"
+
+#: templates/admin/menu-editor.php:137
+msgid "Show all again"
+msgstr "Alle wieder anzeigen"
+
+#: templates/admin/menu-editor.php:141
+msgid "Read-only access: editing menu visibility requires edit rights for this area."
+msgstr "Nur-Lese-Zugriff: Zum Bearbeiten der Menü-Sichtbarkeit werden Bearbeitungsrechte für diesen Bereich benötigt."
+
+#: templates/admin/menu-editor.php:147
+msgid "Order (sort via drag and drop)"
+msgstr "Reihenfolge (per Drag-and-drop sortieren)"
+
+#: templates/admin/menu-editor.php:148
+msgid "Drag the menu items into the desired order."
+msgstr "Ziehen Sie die Menüpunkte in die gewünschte Reihenfolge."
+
+#: templates/admin/menu-editor.php:162
+msgid "Reset order"
+msgstr "Reihenfolge zurücksetzen"
+
+#: templates/admin/menu-editor.php:166
+msgid "Read-only access: changing the menu order requires edit rights for this area."
+msgstr "Nur-Lese-Zugriff: Zum Ändern der Menü-Reihenfolge werden Bearbeitungsrechte für diesen Bereich benötigt."
+
+#: templates/admin/menu-editor.php:180
+msgid "Hide nnax Admin?"
+msgstr "nnax Admin ausblenden?"
+
+#: templates/admin/menu-editor.php:181
+msgid "If you hide the nnax Admin menu item, the settings pages will no longer be visible in the sidebar. You can still access the settings anytime via the \"Settings\" link in the plugin overview page."
+msgstr "Wenn Sie den nnax-Admin-Menüpunkt ausblenden, sind die Einstellungsseiten nicht mehr in der Seitenleiste sichtbar. Sie können jederzeit über den Link „Einstellungen“ auf der Plugin-Übersichtsseite auf die Einstellungen zugreifen."
+
+#: templates/admin/menu-editor.php:184
+msgid "Hide Menu Item"
+msgstr "Menüpunkt ausblenden"
+
+#: templates/admin/userprofile.php:32
+msgid "User profile"
+msgstr "Benutzerprofil"
+
+#: templates/admin/userprofile.php:33
+msgid "Configuring profile pages for user roles"
+msgstr "Profilseiten für Benutzerrollen konfigurieren"
+
+#: templates/admin/userprofile.php:41
+msgid "Enable custom profile page"
+msgstr "Benutzerdefinierte Profilseite aktivieren"
+
+#: templates/admin/userprofile.php:56
+msgid "Page Slug"
+msgstr "Seiten-Slug"
+
+#: templates/admin/userprofile.php:66
+msgid "Allowed roles"
+msgstr "Erlaubte Rollen"
+
+#: templates/admin/userprofile.php:84
+msgid "Select the roles that should have their own profile page."
+msgstr "Wählen Sie die Rollen aus, die eine eigene Profilseite erhalten sollen."
+
+#: templates/admin/userprofile.php:88
+msgid "Profile fields"
+msgstr "Profilfelder"
+
+#: templates/admin/userprofile.php:89
+msgid "The custom profile page provides a simplified interface displaying only key fields, hiding unnecessary fields (like biography, website, social handles, etc.):"
+msgstr "Die benutzerdefinierte Profilseite bietet eine vereinfachte Oberfläche und zeigt nur wichtige Felder an. Unnötige Felder wie Biografie, Website und soziale Profile werden ausgeblendet:"
+
+#: templates/admin/userprofile.php:91
+msgid "Color scheme selection"
+msgstr "Auswahl des Farbschemas"
+
+#: templates/admin/userprofile.php:92
+msgid "Username (read-only)"
+msgstr "Benutzername (nur lesbar)"
+
+#: templates/admin/userprofile.php:93
+msgid "First & Last name"
+msgstr "Vor- und Nachname"
+
+#: templates/admin/userprofile.php:94
+msgid "Email address"
+msgstr "E-Mail-Adresse"
+
+#: templates/admin/userprofile.php:95
+msgid "Password generator & change"
+msgstr "Passwortgenerator und Passwortänderung"
+
+#: templates/admin/userprofile.php:96
+msgid "Active sessions (log out of all other sessions)"
+
+msgstr "Aktive Sitzungen (von allen anderen Sitzungen abmelden)"

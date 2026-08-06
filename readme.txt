@@ -4,7 +4,7 @@ Tags: admin, menu, dashboard, email
 Requires at least: 5.0
 Tested up to: 7.0.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,10 @@ Yes. The plugin is fully internationalized using the `nnax-admin` text domain an
 
 == Upgrade Notice ==
 
+= 1.0.2 =
+
+Added support for premium template aliases and improved extension compatibility.
+
 = 1.0.1 =
 
 Improved compatibility with separately distributed add-ons and extension-provided settings pages.
@@ -85,6 +89,10 @@ Improved compatibility with separately distributed add-ons and extension-provide
 Role/user-scoped menu and dashboard rules, email branding, and Premium compatibility API.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added support for premium template aliases (`logo`, `toolbar`, `updates`) in template render handling.
+* Improved translation strings and settings page compatibility.
 
 = 1.0.1 =
 * Improved callback compatibility for settings pages provided by separately distributed add-ons.

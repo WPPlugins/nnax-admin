@@ -1,80 +1,60 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR nnax IT-Lösungen
-# This file is distributed under the same license as the nnax Admin package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# Copyright (C) 2026 S. Heinrich - nnax IT-Lösungen
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: nnax Admin 1.0.1\n"
-"Report-Msgid-Bugs-To: info@nnax.de\n"
-"POT-Creation-Date: 2026-07-22 08:42+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: nnax Admin 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nnax-admin\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"POT-Creation-Date: 2026-08-06T09:07:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nnax-admin\n"
 
-#. translators: %s: relative plugin file path.
-#: nnax-admin.php:133
-#, php-format
-msgid "Required plugin file is missing: %s"
+#. Plugin Name of the plugin
+#: nnax-admin.php
+#: includes/class-helper.php:31
+#: includes/class-helper.php:34
+msgid "nnax Admin"
 msgstr ""
 
-#: includes/class-admin-color-schemes.php:45
-#: templates/admin/logo-colors.php:199 templates/admin/logo-colors.php:233
-#: templates/admin/logo-colors.php:236
-msgid "Default"
+#. Plugin URI of the plugin
+#: nnax-admin.php
+msgid "https://www.expertonaut.de/produkt/nnax-admin/"
 msgstr ""
 
-#: includes/class-admin-color-schemes.php:49
-msgid "Light"
+#. Description of the plugin
+#: nnax-admin.php
+msgid "WordPress admin menu, dashboard, profile, and email branding controls with premium extension hooks."
 msgstr ""
 
-#: includes/class-admin-color-schemes.php:53
-msgid "Modern"
+#. Author of the plugin
+#: nnax-admin.php
+msgid "S. Heinrich - nnax IT-Lösungen"
 msgstr ""
 
-#: includes/class-admin-color-schemes.php:57
-msgid "Blue"
-msgstr ""
-
-#: includes/class-admin-color-schemes.php:61
-msgid "Coffee"
-msgstr ""
-
-#: includes/class-admin-color-schemes.php:65
-msgid "Ectoplasm"
-msgstr ""
-
-#: includes/class-admin-color-schemes.php:69
-msgid "Midnight"
-msgstr ""
-
-#: includes/class-admin-color-schemes.php:73
-msgid "Ocean"
-msgstr ""
-
-#: includes/class-admin-color-schemes.php:77
-msgid "Sunrise"
+#. Author URI of the plugin
+#: nnax-admin.php
+msgid "https://www.nnax.de"
 msgstr ""
 
 #. translators: %d: number of imported items.
-#: includes/class-admin-menu.php:51
+#: includes/class-admin-menu.php:45
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:87
 #, php-format
 msgid "Import successful - %d items were applied."
 msgstr ""
 
-#: includes/class-admin-menu.php:53
+#: includes/class-admin-menu.php:47
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:89
 msgid "Import completed."
 msgstr ""
 
-#: includes/class-admin-menu.php:56 includes/class-admin-menu.php:65
+#: includes/class-admin-menu.php:50
+#: includes/class-admin-menu.php:59
 #: includes/class-my-profile.php:350
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:71
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:92
@@ -82,59 +62,157 @@ msgstr ""
 msgid "Success"
 msgstr ""
 
-#: includes/class-admin-menu.php:56 includes/class-admin-menu.php:68
+#: includes/class-admin-menu.php:50
+#: includes/class-admin-menu.php:62
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:92
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:116
 msgid "Notice"
 msgstr ""
 
-#: includes/class-admin-menu.php:66
+#: includes/class-admin-menu.php:60
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:114
 msgid "Warning"
 msgstr ""
 
-#: includes/class-admin-menu.php:67 includes/class-admin-menu.php:73
+#: includes/class-admin-menu.php:61
+#: includes/class-admin-menu.php:67
 #: includes/class-my-profile.php:333
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:115
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:131
 msgid "Error"
 msgstr ""
 
-#: includes/class-admin-menu.php:257 includes/class-admin-menu.php:285
-#: includes/class-admin-menu.php:329 includes/class-admin-menu.php:347
-#: includes/class-admin-menu.php:365 includes/class-menu-editor.php:92
-#: includes/class-menu-editor.php:105 includes/class-my-profile.php:314
-#: includes/class-nnaxadmin-settings.php:122
-#: includes/class-nnaxadmin-settings.php:143
-#: includes/class-nnaxadmin-settings.php:155
-#: includes/class-nnaxadmin-settings.php:161
-#: includes/class-nnaxadmin-settings.php:167
+#: includes/class-admin-menu.php:98
+#: includes/class-admin-menu.php:138
+#: includes/class-admin-menu.php:169
+#: includes/class-dashboard-editor.php:111
+#: includes/class-email-branding.php:238
+#: includes/class-email-branding.php:261
+#: includes/class-menu-editor.php:92
+#: includes/class-menu-editor.php:115
+#: includes/class-my-profile.php:314
+#: includes/class-nnaxadmin-settings.php:117
+#: includes/class-nnaxadmin-settings.php:133
+#: includes/class-nnaxadmin-settings.php:145
+#: includes/class-nnaxadmin-settings.php:151
+#: includes/class-nnaxadmin-settings.php:157
 msgid "No access."
 msgstr ""
 
-#: includes/class-admin-menu.php:274
+#: includes/class-admin-menu.php:127
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:72
 msgid "Saved."
 msgstr ""
 
-#: includes/class-admin-menu.php:318 includes/class-admin-menu.php:336
-#: includes/class-admin-menu.php:354 includes/class-admin-menu.php:372
+#: includes/class-admin-menu.php:158
+#: includes/class-admin-menu.php:183
+#: includes/class-dashboard-editor.php:143
 msgid "Reset complete."
 msgstr ""
 
-#: includes/class-helper.php:31 includes/class-helper.php:34
-#: includes/class-privacy.php:28
-msgid "nnax Admin"
+#: includes/class-email-branding.php:204
+#: includes/class-woocommerce-email-branding.php:53
+msgid "This is your email footer."
 msgstr ""
 
-#: includes/class-hide-updates.php:247
-#, php-format
-msgid "%d Update"
-msgid_plural "%d Updates"
-msgstr[0] ""
-msgstr[1] ""
+#: includes/class-email-branding.php:256
+msgid "Template was saved."
+msgstr ""
 
-#: includes/class-my-profile.php:84 includes/class-my-profile.php:85
+#: includes/class-email-branding.php:277
+msgid "Template was reset to default."
+msgstr ""
+
+#: includes/class-email-branding.php:300
+msgid "Please enter a valid email address for the test email."
+msgstr ""
+
+#. translators: %s: the invalid from-email address.
+#: includes/class-email-branding.php:315
+#, php-format
+msgid "The sender email address \"%s\" is invalid. Please enter a valid sender address or leave the field empty."
+msgstr ""
+
+#: includes/class-email-branding.php:323
+msgid "nnax Admin test email"
+msgstr ""
+
+#: includes/class-email-branding.php:324
+msgid "This is a test email with your branding."
+msgstr ""
+
+#. translators: %s: recipient email address.
+#: includes/class-email-branding.php:373
+#, php-format
+msgid "Test email was sent to %s."
+msgstr ""
+
+#: includes/class-email-branding.php:406
+msgid "The test email could not be sent."
+msgstr ""
+
+#: includes/class-email-branding.php:411
+msgid "The email could not be prepared internally. Please check the sender address and email settings."
+msgstr ""
+
+#: includes/class-email-branding.php:414
+msgid "The PHP mail function is not available on this server. An SMTP plugin is required."
+msgstr ""
+
+#: includes/class-email-branding.php:415
+msgid "SMTP connection failed. Please check the SMTP settings."
+msgstr ""
+
+#: includes/class-email-branding.php:416
+msgid "Connection to the SMTP server failed."
+msgstr ""
+
+#: includes/class-email-branding.php:417
+msgid "SMTP error: connection to the SMTP server is not possible."
+msgstr ""
+
+#: includes/class-email-branding.php:418
+msgid "SMTP error: authentication failed. Check the username or password."
+msgstr ""
+
+#: includes/class-email-branding.php:419
+msgid "An invalid sender email address was provided."
+msgstr ""
+
+#: includes/class-email-branding.php:420
+msgid "The email message is empty."
+msgstr ""
+
+#: includes/class-email-branding.php:421
+msgid "At least one recipient email address is required."
+msgstr ""
+
+#: includes/class-email-branding.php:422
+msgid "Mailer error: the email could not be sent."
+msgstr ""
+
+#: includes/class-email-branding.php:423
+msgid "The specified sender address was rejected by the server."
+msgstr ""
+
+#: includes/class-email-branding.php:424
+msgid "The recipient list is empty."
+msgstr ""
+
+#: includes/class-email-branding.php:425
+msgid "Opening the SMTP connection failed."
+msgstr ""
+
+#: includes/class-email-branding.php:426
+msgid "There is no connection to the SMTP server."
+msgstr ""
+
+#: includes/class-email-branding.php:439
+msgid "Please check the email settings. An SMTP plugin is required for local server environments."
+msgstr ""
+
+#: includes/class-my-profile.php:84
+#: includes/class-my-profile.php:85
 #: includes/class-my-profile.php:323
 msgid "My profile"
 msgstr ""
@@ -211,7 +289,8 @@ msgstr ""
 msgid "Cancel password change"
 msgstr ""
 
-#: includes/class-my-profile.php:452 templates/admin/menu-editor.php:151
+#: includes/class-my-profile.php:452
+#: templates/admin/menu-editor.php:183
 msgid "Cancel"
 msgstr ""
 
@@ -235,7 +314,8 @@ msgstr ""
 msgid "Log out everywhere"
 msgstr ""
 
-#: includes/class-nnaxadmin-assets.php:68 templates/admin/logo-colors.php:137
+#: includes/class-nnaxadmin-assets.php:68
+#: templates/admin/email-branding.php:78
 msgid "Choose image"
 msgstr ""
 
@@ -251,59 +331,27 @@ msgstr ""
 msgid "No file selected"
 msgstr ""
 
-#: includes/class-nnaxadmin-assets.php:89 templates/admin/logo-colors.php:198
-#: templates/admin/logo-colors.php:270
-msgid "Name"
-msgstr ""
-
-#: includes/class-nnaxadmin-assets.php:91
-msgid "Color 1"
-msgstr ""
-
-#: includes/class-nnaxadmin-assets.php:92
-msgid "Color 2"
-msgstr ""
-
-#: includes/class-nnaxadmin-assets.php:93
-msgid "Color 3"
-msgstr ""
-
-#: includes/class-nnaxadmin-assets.php:94
-msgid "Color 4"
-msgstr ""
-
-#: includes/class-nnaxadmin-assets.php:96
-msgid "Pending"
-msgstr ""
-
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:27
-#: includes/class-nnaxadmin-settings.php:175
-#: includes/class-nnaxadmin-settings.php:176
 msgid "Logo & Design"
 msgstr ""
 
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:28
-#: includes/class-nnaxadmin-settings.php:182
-#: includes/class-nnaxadmin-settings.php:183
 msgid "Toolbar & Footer"
 msgstr ""
 
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:29
-#: includes/class-nnaxadmin-settings.php:189
-#: includes/class-nnaxadmin-settings.php:190
+#: includes/class-nnaxadmin-settings.php:165
+#: includes/class-nnaxadmin-settings.php:166
 msgid "Menu Editor"
 msgstr ""
 
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:30
-#: includes/class-nnaxadmin-settings.php:196
-#: includes/class-nnaxadmin-settings.php:197
-#: templates/admin/update-settings.php:25
 msgid "Update Manager"
 msgstr ""
 
 #: includes/class-nnaxadmin-settings-admin-ui-trait.php:31
-#: includes/class-nnaxadmin-settings.php:203
-#: includes/class-nnaxadmin-settings.php:204
+#: includes/class-nnaxadmin-settings.php:186
+#: includes/class-nnaxadmin-settings.php:187
 msgid "User Profile"
 msgstr ""
 
@@ -311,11 +359,14 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: includes/class-privacy.php:25
-msgid ""
-"nnax Admin stores configuration settings locally in the WordPress database "
-"to customize the admin area. No personal data is collected, stored, or "
-"processed by the plugin."
+#: includes/class-nnaxadmin-settings.php:172
+#: includes/class-nnaxadmin-settings.php:173
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-nnaxadmin-settings.php:179
+#: includes/class-nnaxadmin-settings.php:180
+msgid "Email Branding"
 msgstr ""
 
 #: includes/readonly-banner.php:24
@@ -326,258 +377,197 @@ msgstr ""
 msgid "Changes and critical actions are disabled for your role."
 msgstr ""
 
-#: templates/admin/logo-colors.php:99
-msgid "Logo and Design"
+#. translators: %s: relative plugin file path.
+#: nnax-admin.php:139
+#, php-format
+msgid "Required plugin file is missing: %s"
 msgstr ""
 
-#: templates/admin/logo-colors.php:100
-msgid "Customize the logo and admin design."
+#: templates/admin/dashboard-settings.php:21
+msgid "Dashboard widgets (whitelist by role)"
 msgstr ""
 
-#: templates/admin/logo-colors.php:108
-msgid "Primary color"
+#: templates/admin/dashboard-settings.php:22
+msgid "Define which dashboard widgets are visible for each role. If none are selected, all widgets are shown."
 msgstr ""
 
-#: templates/admin/logo-colors.php:113
-msgid "Accent color"
+#: templates/admin/dashboard-settings.php:35
+msgid "Activity"
 msgstr ""
 
-#: templates/admin/logo-colors.php:121
-msgid "Icon - normal"
+#: templates/admin/dashboard-settings.php:36
+msgid "At a glance"
 msgstr ""
 
-#: templates/admin/logo-colors.php:126
-msgid "Icon - active"
+#: templates/admin/dashboard-settings.php:37
+msgid "Quick draft"
 msgstr ""
 
-#: templates/admin/logo-colors.php:133
-msgid "Sidebar brand logo"
+#: templates/admin/dashboard-settings.php:38
+msgid "WordPress events and news"
 msgstr ""
 
-#: templates/admin/logo-colors.php:143
-msgid "Sidebar background"
+#: templates/admin/dashboard-settings.php:39
+msgid "Site health status"
 msgstr ""
 
-#: templates/admin/logo-colors.php:148
-msgid "Sidebar text color"
+#: templates/admin/dashboard-settings.php:85
+msgid "Individual user rule"
 msgstr ""
 
-#: templates/admin/logo-colors.php:156
-msgid "Active menu item - background"
+#: templates/admin/dashboard-settings.php:86
+msgid "An individual user rule takes precedence over the user role rule."
 msgstr ""
 
-#: templates/admin/logo-colors.php:161
-msgid "Active menu item - text"
+#: templates/admin/dashboard-settings.php:88
+msgid "Select a user"
 msgstr ""
 
-#: templates/admin/logo-colors.php:168
-msgid "Fonts"
-msgstr ""
-
-#: templates/admin/logo-colors.php:186
-msgid "Color scheme settings"
-msgstr ""
-
-#: templates/admin/logo-colors.php:189
-msgid "Rename, set a default, enable/disable, or delete."
-msgstr ""
-
-#: templates/admin/logo-colors.php:190
-msgid "Users keep their scheme; deleted schemes fall back to default."
-msgstr ""
-
-#: templates/admin/logo-colors.php:195 templates/admin/logo-colors.php:267
-msgid "Scheme"
-msgstr ""
-
-#: templates/admin/logo-colors.php:196 templates/admin/logo-colors.php:268
-msgid "Type"
-msgstr ""
-
-#: templates/admin/logo-colors.php:197 templates/admin/logo-colors.php:269
-msgid "Colors"
-msgstr ""
-
-#: templates/admin/logo-colors.php:200 templates/admin/logo-colors.php:240
-#: templates/admin/logo-colors.php:243
-msgid "Active"
-msgstr ""
-
-#: templates/admin/logo-colors.php:201 templates/admin/logo-colors.php:249
-msgid "Delete"
-msgstr ""
-
-#: templates/admin/logo-colors.php:211 templates/admin/logo-colors.php:278
-#: templates/admin/logo-colors.php:283
-msgid "Custom"
-msgstr ""
-
-#: templates/admin/logo-colors.php:211 templates/admin/logo-colors.php:278
-#: templates/admin/logo-colors.php:283
-msgid "WordPress"
-msgstr ""
-
-#: templates/admin/logo-colors.php:260
-msgid "Deleted color schemes"
-msgstr ""
-
-#: templates/admin/logo-colors.php:263
-msgid "No deleted color schemes."
-msgstr ""
-
-#: templates/admin/logo-colors.php:271
-msgid "Actions"
-msgstr ""
-
-#: templates/admin/logo-colors.php:297
-msgid "Restore"
-msgstr ""
-
-#: templates/admin/logo-colors.php:299
-msgid "Remove permanently"
-msgstr ""
-
-#: templates/admin/logo-colors.php:317
-msgid "Custom color schemes"
-msgstr ""
-
-#: templates/admin/logo-colors.php:318
-msgid ""
-"Use this section to create new custom color schemes. Manage all schemes in "
-"the table above."
-msgstr ""
-
-#: templates/admin/logo-colors.php:322
-msgid "Add custom color scheme"
-msgstr ""
-
-#: templates/admin/logo-colors.php:329 templates/admin/menu-editor.php:142
-#: templates/admin/toolbar-settings.php:72
-#: templates/admin/update-settings.php:152 templates/admin/userprofile.php:103
+#: templates/admin/dashboard-settings.php:110
+#: templates/admin/email-branding.php:128
+#: templates/admin/menu-editor.php:174
+#: templates/admin/userprofile.php:103
 msgid "Save settings"
 msgstr ""
 
-#: templates/admin/logo-colors.php:339 templates/admin/logo-colors.php:340
-#: templates/admin/toolbar-settings.php:85
-#: templates/admin/toolbar-settings.php:86
-#: templates/admin/update-settings.php:162
-#: templates/admin/update-settings.php:163 templates/admin/userprofile.php:113
+#: templates/admin/dashboard-settings.php:120
+#: templates/admin/dashboard-settings.php:121
+#: templates/admin/userprofile.php:113
 #: templates/admin/userprofile.php:114
 msgid "Reset"
 msgstr ""
 
-#: templates/admin/menu-editor.php:74
+#: templates/admin/email-branding.php:22
+msgid "This is the email footer."
+msgstr ""
+
+#: templates/admin/email-branding.php:25
+msgid "Logo"
+msgstr ""
+
+#: templates/admin/email-branding.php:31
+msgid "This is sample content for the email preview."
+msgstr ""
+
+#: templates/admin/email-branding.php:40
+msgid "Email branding"
+msgstr ""
+
+#: templates/admin/email-branding.php:41
+msgid "Customize the email template here."
+msgstr ""
+
+#: templates/admin/email-branding.php:51
+msgid "Enable email branding"
+msgstr ""
+
+#: templates/admin/email-branding.php:63
+#: templates/admin/email-branding.php:67
+msgid "Send test email"
+msgstr ""
+
+#: templates/admin/email-branding.php:65
+msgid "recipient@example.com"
+msgstr ""
+
+#: templates/admin/email-branding.php:75
+msgid "Fallback logo (if theme has no logo)"
+msgstr ""
+
+#: templates/admin/email-branding.php:82
+msgid "Adjust logo width"
+msgstr ""
+
+#: templates/admin/email-branding.php:97
+msgid "Sender name"
+msgstr ""
+
+#: templates/admin/email-branding.php:101
+msgid "Sender email"
+msgstr ""
+
+#: templates/admin/email-branding.php:107
+msgid "Footer HTML"
+msgstr ""
+
+#: templates/admin/email-branding.php:114
+msgid "HTML template"
+msgstr ""
+
+#: templates/admin/email-branding.php:119
+msgid "Live preview"
+msgstr ""
+
+#: templates/admin/email-branding.php:133
+msgid "Reset to default"
+msgstr ""
+
+#: templates/admin/menu-editor.php:79
 msgid "Menu customization"
 msgstr ""
 
-#: templates/admin/menu-editor.php:75
+#: templates/admin/menu-editor.php:80
 msgid "Hide menu items and customize the menu order."
 msgstr ""
 
-#: templates/admin/menu-editor.php:85
+#: templates/admin/menu-editor.php:91
+msgid "Rule scope"
+msgstr ""
+
+#: templates/admin/menu-editor.php:92
+msgid "Select a role or individual user. Individual user rules take precedence over role rules."
+msgstr ""
+
+#: templates/admin/menu-editor.php:95
+msgid "Default / legacy rule"
+msgstr ""
+
+#: templates/admin/menu-editor.php:96
+msgid "Role rule"
+msgstr ""
+
+#: templates/admin/menu-editor.php:97
+msgid "User rule"
+msgstr ""
+
+#: templates/admin/menu-editor.php:117
 msgid "Hide menu items"
 msgstr ""
 
-#: templates/admin/menu-editor.php:105
+#: templates/admin/menu-editor.php:137
 msgid "Show all again"
 msgstr ""
 
-#: templates/admin/menu-editor.php:109
-msgid ""
-"Read-only access: editing menu visibility requires edit rights for this area."
+#: templates/admin/menu-editor.php:141
+msgid "Read-only access: editing menu visibility requires edit rights for this area."
 msgstr ""
 
-#: templates/admin/menu-editor.php:115
+#: templates/admin/menu-editor.php:147
 msgid "Order (sort via drag and drop)"
 msgstr ""
 
-#: templates/admin/menu-editor.php:116
+#: templates/admin/menu-editor.php:148
 msgid "Drag the menu items into the desired order."
 msgstr ""
 
-#: templates/admin/menu-editor.php:130
+#: templates/admin/menu-editor.php:162
 msgid "Reset order"
 msgstr ""
 
-#: templates/admin/menu-editor.php:134
-msgid ""
-"Read-only access: changing the menu order requires edit rights for this area."
+#: templates/admin/menu-editor.php:166
+msgid "Read-only access: changing the menu order requires edit rights for this area."
 msgstr ""
 
-#: templates/admin/menu-editor.php:148
+#: templates/admin/menu-editor.php:180
 msgid "Hide nnax Admin?"
 msgstr ""
 
-#: templates/admin/menu-editor.php:149
-msgid ""
-"If you hide the nnax Admin menu item, the settings pages will no longer be "
-"visible in the sidebar. You can still access the settings anytime via the "
-"\"Settings\" link in the plugin overview page."
+#: templates/admin/menu-editor.php:181
+msgid "If you hide the nnax Admin menu item, the settings pages will no longer be visible in the sidebar. You can still access the settings anytime via the \"Settings\" link in the plugin overview page."
 msgstr ""
 
-#: templates/admin/menu-editor.php:152
+#: templates/admin/menu-editor.php:184
 msgid "Hide Menu Item"
-msgstr ""
-
-#: templates/admin/toolbar-settings.php:22
-msgid "Sidebar, Toolbar and Footer"
-msgstr ""
-
-#: templates/admin/toolbar-settings.php:23
-msgid "Customize the sidebar, toolbar, and footer bar."
-msgstr ""
-
-#: templates/admin/toolbar-settings.php:31
-msgid "Toolbar: remove WordPress logo"
-msgstr ""
-
-#: templates/admin/toolbar-settings.php:39
-msgid "Admin footer text"
-msgstr ""
-
-#: templates/admin/toolbar-settings.php:52
-msgid "Remove admin footer completely"
-msgstr ""
-
-#: templates/admin/update-settings.php:26
-msgid "Hide the various updates"
-msgstr ""
-
-#: templates/admin/update-settings.php:34
-msgid "Core updates"
-msgstr ""
-
-#: templates/admin/update-settings.php:47
-msgid "Plugin updates"
-msgstr ""
-
-#: templates/admin/update-settings.php:60
-msgid "Theme updates"
-msgstr ""
-
-#: templates/admin/update-settings.php:73
-msgid "Translation updates"
-msgstr ""
-
-#: templates/admin/update-settings.php:88
-msgid "Individual themes"
-msgstr ""
-
-#: templates/admin/update-settings.php:92
-msgid "Select themes"
-msgstr ""
-
-#: templates/admin/update-settings.php:93
-#: templates/admin/update-settings.php:124
-msgid "(expand and collapse)"
-msgstr ""
-
-#: templates/admin/update-settings.php:118
-msgid "Individual plugins"
-msgstr ""
-
-#: templates/admin/update-settings.php:123
-msgid "Select plugins"
 msgstr ""
 
 #: templates/admin/userprofile.php:32
@@ -609,10 +599,7 @@ msgid "Profile fields"
 msgstr ""
 
 #: templates/admin/userprofile.php:89
-msgid ""
-"The custom profile page provides a simplified interface displaying only key "
-"fields, hiding unnecessary fields (like biography, website, social handles, "
-"etc.):"
+msgid "The custom profile page provides a simplified interface displaying only key fields, hiding unnecessary fields (like biography, website, social handles, etc.):"
 msgstr ""
 
 #: templates/admin/userprofile.php:91
