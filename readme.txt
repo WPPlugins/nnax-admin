@@ -2,9 +2,9 @@
 Contributors: nnaxitloesungen
 Tags: admin, menu, dashboard, email
 Requires at least: 5.0
-Tested up to: 7.0.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,10 @@ Yes. The plugin is fully internationalized using the `nnax-admin` text domain an
 
 == Upgrade Notice ==
 
+= 1.0.3 =
+
+Updated compatibility metadata for WordPress 7.2 and refreshed the plugin version.
+
 = 1.0.2 =
 
 Added support for premium template aliases and improved extension compatibility.
@@ -89,6 +93,10 @@ Improved compatibility with separately distributed add-ons and extension-provide
 Role/user-scoped menu and dashboard rules, email branding, and Premium compatibility API.
 
 == Changelog ==
+
+= 1.0.3 =
+* Updated tested WordPress version to 7.2.
+* Updated plugin version metadata to 1.0.3.
 
 = 1.0.2 =
 * Added support for premium template aliases (`logo`, `toolbar`, `updates`) in template render handling.
